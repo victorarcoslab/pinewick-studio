@@ -1,0 +1,60 @@
+{
+ "slot": 1,
+ "day": "2026-12-09",
+ "title": "Who Stole Pinewick Bakery's Cake Stand?",
+ "description": "A four thousand dollar cake stand vanishes from Pinewick Bakery during a brief power outage. Pay close attention to the wall clock to solve this cozy mystery.\n\nThis video is a work of fiction for entertainment. The town, the characters and the events are invented, and any resemblance to real people or cases is coincidental. Script, 3D scenes and narration were produced with the help of AI tools.\n\n#shorts #mystery #riddle",
+ "tags": [
+  "pinewick mysteries",
+  "cozy mystery",
+  "riddle",
+  "whodunit",
+  "detective puzzle",
+  "logic puzzle",
+  "mystery short",
+  "bakery mystery",
+  "brain teaser",
+  "riddles with answers"
+ ],
+ "topic": "The Bakery Clock Lie",
+ "roteiro_title": "Who Stole the $4,000 Bakery Stand?",
+ "qa": {
+  "ok": true,
+  "duracao": 62.66,
+  "problemas": [],
+  "avisos": [
+   "números na tela que a narração não diz: [40.0, 50.0]"
+  ]
+ },
+ "tomadas": [
+  "news",
+  "phone",
+  "objeto",
+  "quote",
+  "chat",
+  "receipt",
+  "phone",
+  "chat",
+  "objeto",
+  "receipt",
+  "bars",
+  "objeto",
+  "phone",
+  "quote"
+ ],
+ "narracao": [
+  "Pinewick Bakery’s four thousand dollar cake stand vanished yesterday.",
+  "The display lock opened during a ten minute power outage at five thirty.",
+  "The bakery’s plug-in wall clock paused during the outage without battery backup.",
+  "That outage left the clock lagging exactly ten minutes behind real time.",
+  "Three suspects were in the bakery before closing time at six.",
+  "Clara, the decorator, said she frosted cupcakes until her five thirty break.",
+  "Mark, the delivery driver, said he dropped flour boxes at five twenty.",
+  "Leo, the tailor, claimed he walked in at five fifty real time.",
+  "Leo insisted the wall clock read exactly five fifty when he entered.",
+  "The manager locked the main bakery doors at six o'clock sharp.",
+  "At real time five fifty, the wall clock displayed five forty.",
+  "If the wall clock read five fifty, real time was six o'clock.",
+  "Pause here and name your suspect. Who stole the cake stand?",
+  "Leo lied! The wall clock read five forty at five fifty, not fifty-fifty."
+ ]
+}
