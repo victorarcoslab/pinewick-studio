@@ -1,0 +1,62 @@
+{
+ "slot": 3,
+ "day": "2026-12-09",
+ "title": "Who Forged Pinewick's $10,000 Historical Receipt?",
+ "description": "A newly discovered 1892 Gala receipt promises a $10,000 tax credit, but something isn't right. Examine the historical clues and name the fraudster before time runs out.\n\nThis video is a work of fiction for entertainment. The town, the characters and the events are invented, and any resemblance to real people or cases is coincidental. Script, 3D scenes and narration were produced with the help of AI tools.\n\n#shorts #mystery #riddle",
+ "tags": [
+  "cozy mystery",
+  "riddle",
+  "puzzle",
+  "detective",
+  "whodunit",
+  "pinewick mysteries",
+  "shorts",
+  "brain teaser",
+  "history mystery",
+  "mystery puzzle"
+ ],
+ "topic": "The 1892 Winter Gala forgery",
+ "roteiro_title": "The Bright Lie of Pinewick",
+ "qa": {
+  "ok": true,
+  "duracao": 64.29,
+  "problemas": [],
+  "avisos": [
+   "números na tela que a narração não diz: [1890.0, 1898.0]"
+  ]
+ },
+ "tomadas": [
+  "news",
+  "objeto",
+  "quote",
+  "chat",
+  "objeto",
+  "chat",
+  "objeto",
+  "receipt",
+  "objeto",
+  "news",
+  "bars",
+  "objeto",
+  "quote",
+  "phone",
+  "quote"
+ ],
+ "narracao": [
+  "Pinewick’s famous 1892 Gala receipt has just been exposed as a forgery.",
+  "It surfaced last week, allegedly signed by the town’s very first founder.",
+  "A $10,000 tax credit was the reward for this rare historical find.",
+  "Archivist Clara says she only processed the donation for the museum.",
+  "The credit goes to whoever can prove the document is truly authentic.",
+  "Collector Simon claims he found the receipt inside his grandfather’s diary.",
+  "Arthur the restorer officially verified that the ink was perfectly genuine.",
+  "The receipt lists lace, punch, and 20 electric bulbs for the event.",
+  "But Pinewick’s history books tell a very different story about electricity.",
+  "The town’s first electric power station did not open until 1895.",
+  "That is 3 years after this receipt was supposedly written and paid.",
+  "Simon’s grandfather couldn't buy bulbs before the town had any power.",
+  "Pause here and name your suspect. Who forged the 1892 receipt?",
+  "Simon. He forged the document to claim that $10,000 tax credit.",
+  "In Pinewick, a bright idea cannot hide a dark lie."
+ ]
+}

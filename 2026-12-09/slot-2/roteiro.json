@@ -1,0 +1,296 @@
+{
+ "topic": "Pinewick Library swap mystery solved by hourglass flow duration",
+ "title": "The Antique Hourglass Swap",
+ "character": "The Narrator, Detective",
+ "retention_devices": "Peak is beat 10 showing the timeline discrepancy bar chart; re-hooks open at beat 5 (math check), beat 8 (Carl's contradiction), and beat 12 (the viewer challenge).",
+ "beats": [
+  {
+   "say": "At 4:00 PM, Pinewick Library's 30-minute brass hourglass was swapped.",
+   "emotion": "curious",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "PINEWICK NEWS",
+      "BRASS HOURGLAS",
+      "SWAPPED AT 4PM"
+     ],
+     "circle": "SWAPPED",
+     "sub": "18th-century display piece replaced with cheap glass copy."
+    }
+   }
+  },
+  {
+   "say": "The display holds a single antique 30-minute brass hourglass.",
+   "emotion": "focused",
+   "shot": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "DISPLAY ITEM",
+    "name": "Brass Timer",
+    "display": "",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Duration",
+      "sub": "Runs for 30 minutes"
+     },
+     {
+      "label": "Material",
+      "sub": "Solid brass frame"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Three staff members were near the display case that afternoon.",
+   "emotion": "mysterious",
+   "shot": {
+    "type": "phone",
+    "title": "STAFF ROSTER",
+    "header": "Pinewick Lib",
+    "big_label": "STAFF ON DUTY",
+    "big_value": "3 Staff",
+    "rows": [
+     {
+      "label": "Clerk",
+      "value": "Alan"
+     },
+     {
+      "label": "Binder",
+      "value": "Bella"
+     },
+     {
+      "label": "Janitor",
+      "value": "Carl"
+     }
+    ],
+    "banner": "ROSTER LOG",
+    "banner_sub": "3 staff near display"
+   }
+  },
+  {
+   "say": "Alan the clerk says he flipped the 30-minute hourglass at 3:00 PM sharp.",
+   "emotion": "intrigued",
+   "shot": {
+    "type": "chat",
+    "title": "ALAN LOG",
+    "header": "Alan",
+    "messages": [
+     {
+      "from": "them",
+      "text": "I flipped the 30-minute hourglass at 3:00 PM sharp."
+     },
+     {
+      "from": "me",
+      "text": "Did anyone see you?"
+     }
+    ],
+    "banner": "ALAN LOGGED",
+    "banner_sub": "Flipped at 3:00 PM"
+   }
+  },
+  {
+   "say": "A 30-minute flip at 3:00 PM means the sand stops flowing at 3:30 PM.",
+   "emotion": "analytical",
+   "shot": {
+    "type": "receipt",
+    "store": "LIBRARY LOG",
+    "items": [
+     {
+      "label": "Start Time",
+      "value": "3:00 PM"
+     },
+     {
+      "label": "Duration",
+      "value": "30 mins"
+     }
+    ],
+    "total_label": "STOP TIME",
+    "total_value": "3:30 PM"
+   }
+  },
+  {
+   "say": "Bella the binder claims she saw sand running at 3:20 PM.",
+   "emotion": "thoughtful",
+   "shot": {
+    "type": "chat",
+    "title": "BELLA LOG",
+    "header": "Bella",
+    "messages": [
+     {
+      "from": "them",
+      "text": "At 3:20 PM, sand was still running down."
+     },
+     {
+      "from": "me",
+      "text": "Was it flowing?"
+     }
+    ],
+    "banner": "BELLA LOGGED",
+    "banner_sub": "Saw sand at 3:20 PM"
+   }
+  },
+  {
+   "say": "At 3:20 PM, 20 minutes had passed, so sand should still be running.",
+   "emotion": "reassuring",
+   "shot": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "BELLA CHECK",
+    "name": "Check Time",
+    "display": "3:20",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Elapsed",
+      "sub": "20 minutes"
+     },
+     {
+      "label": "Status",
+      "sub": "Sand flowing normally"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Carl the janitor claims he saw sand still running at 3:50 PM.",
+   "emotion": "suspicious",
+   "shot": {
+    "type": "chat",
+    "title": "CARL LOG",
+    "header": "Carl",
+    "messages": [
+     {
+      "from": "them",
+      "text": "At 3:50 PM, I saw sand still running down."
+     },
+     {
+      "from": "me",
+      "text": "Are you sure?"
+     }
+    ],
+    "banner": "CARL LOGGED",
+    "banner_sub": "Saw sand at 3:50 PM"
+   }
+  },
+  {
+   "say": "The theft was discovered at 4:00 PM when the glass replica was found.",
+   "emotion": "tense",
+   "shot": {
+    "type": "phone",
+    "title": "INCIDENT REPORT",
+    "header": "Pinewick Lib",
+    "big_label": "DISCOVERY TIME",
+    "big_value": "4:00 PM",
+    "rows": [
+     {
+      "label": "Item",
+      "value": "Replica"
+     },
+     {
+      "label": "Status",
+      "value": "Original"
+     }
+    ],
+    "banner": "ALERT RAISED",
+    "banner_sub": "Discovered at 4:00 PM"
+   }
+  },
+  {
+   "say": "Bella checked at 20 minutes, sand ends at 30, but Carl claimed 50 minutes.",
+   "emotion": "sharp",
+   "shot": {
+    "type": "bars",
+    "title": "TIMELINE\nMINUTES",
+    "subtitle": "Minutes after 3:00 PM",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Bella",
+      "value": 20.0
+     },
+     {
+      "label": "End",
+      "value": 30.0
+     },
+     {
+      "label": "Carl",
+      "value": 50.0
+     }
+    ],
+    "hero": 2
+   }
+  },
+  {
+   "say": "One suspect made a physical claim that is completely impossible.",
+   "emotion": "dramatic",
+   "shot": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "EVIDENCE LOG",
+    "name": "Analysis",
+    "display": "Impossible Statement Found",
+    "fill": 0.9,
+    "callouts": [
+     {
+      "label": "Physics",
+      "sub": "Sand stops at 3:30 PM"
+     },
+     {
+      "label": "Anomaly",
+      "sub": "Carl's 3:50 PM claim"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pause here. Who swapped the library's brass hourglass?",
+   "emotion": "challenging",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "WHO SWAPPED",
+     "THE HOURGLASS?"
+    ],
+    "highlight": "SWAPPED"
+   }
+  },
+  {
+   "say": "Carl did it. Sand flipped at 3:00 PM stopped at 3:30 PM, not 3:50 PM.",
+   "emotion": "triumphant",
+   "shot": {
+    "type": "objeto",
+    "object": "price_tag",
+    "title": "SOLVED",
+    "name": "Culprit",
+    "display": "CARL",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Carl's Lie",
+      "sub": "Sand stopped at 3:30 PM"
+     },
+     {
+      "label": "Proof",
+      "sub": "Could not run at 3:50 PM"
+     }
+    ]
+   }
+  },
+  {
+   "say": "When your alibi relies on running sand, make sure time is on your side.",
+   "emotion": "wry",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "TIME RAN OUT",
+     "ON CARL"
+    ],
+    "highlight": "CARL"
+   }
+  }
+ ],
+ "words": 166,
+ "angulo": "a swap: a real thing replaced by a copy, and the small physical detail that could not be faked"
+}

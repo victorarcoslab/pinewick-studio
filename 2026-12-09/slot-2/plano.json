@@ -1,0 +1,336 @@
+{
+ "day": "2026-12-09",
+ "slot": 2,
+ "fps": 24,
+ "total": 65.518,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 5.319,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "PINEWICK NEWS",
+      "BRASS HOURGLAS",
+      "SWAPPED AT 4PM"
+     ],
+     "circle": "SWAPPED",
+     "sub": "18th-century display piece replaced with cheap glass copy."
+    },
+    "frames": 128,
+    "seed": 43
+   }
+  },
+  {
+   "i": 1,
+   "start": 5.319,
+   "end": 9.032,
+   "spec": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "DISPLAY ITEM",
+    "name": "Brass Timer",
+    "display": "",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Duration",
+      "sub": "Runs for 30 minutes"
+     },
+     {
+      "label": "Material",
+      "sub": "Solid brass frame"
+     }
+    ],
+    "frames": 89,
+    "seed": 44
+   }
+  },
+  {
+   "i": 2,
+   "start": 9.032,
+   "end": 12.484,
+   "spec": {
+    "type": "phone",
+    "title": "STAFF ROSTER",
+    "header": "Pinewick Lib",
+    "big_label": "STAFF ON DUTY",
+    "big_value": "3 Staff",
+    "rows": [
+     {
+      "label": "Clerk",
+      "value": "Alan"
+     },
+     {
+      "label": "Binder",
+      "value": "Bella"
+     },
+     {
+      "label": "Janitor",
+      "value": "Carl"
+     }
+    ],
+    "banner": "ROSTER LOG",
+    "banner_sub": "3 staff near display",
+    "frames": 83,
+    "seed": 43
+   }
+  },
+  {
+   "i": 3,
+   "start": 12.484,
+   "end": 17.799,
+   "spec": {
+    "type": "chat",
+    "title": "ALAN LOG",
+    "header": "Alan",
+    "messages": [
+     {
+      "from": "them",
+      "text": "I flipped the 30-minute hourglass at 3:00 PM sharp."
+     },
+     {
+      "from": "me",
+      "text": "Did anyone see you?"
+     }
+    ],
+    "banner": "ALAN LOGGED",
+    "banner_sub": "Flipped at 3:00 PM",
+    "frames": 128,
+    "seed": 43
+   }
+  },
+  {
+   "i": 4,
+   "start": 17.799,
+   "end": 23.934,
+   "spec": {
+    "type": "receipt",
+    "store": "LIBRARY LOG",
+    "items": [
+     {
+      "label": "Start Time",
+      "value": "3:00 PM"
+     },
+     {
+      "label": "Duration",
+      "value": "30 mins"
+     }
+    ],
+    "total_label": "STOP TIME",
+    "total_value": "3:30 PM",
+    "frames": 147,
+    "seed": 43
+   }
+  },
+  {
+   "i": 5,
+   "start": 23.934,
+   "end": 27.812,
+   "spec": {
+    "type": "chat",
+    "title": "BELLA LOG",
+    "header": "Bella",
+    "messages": [
+     {
+      "from": "them",
+      "text": "At 3:20 PM, sand was still running down."
+     },
+     {
+      "from": "me",
+      "text": "Was it flowing?"
+     }
+    ],
+    "banner": "BELLA LOGGED",
+    "banner_sub": "Saw sand at 3:20 PM",
+    "frames": 93,
+    "seed": 43
+   }
+  },
+  {
+   "i": 6,
+   "start": 27.812,
+   "end": 32.429,
+   "spec": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "BELLA CHECK",
+    "name": "Check Time",
+    "display": "3:20",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Elapsed",
+      "sub": "20 minutes"
+     },
+     {
+      "label": "Status",
+      "sub": "Sand flowing normally"
+     }
+    ],
+    "frames": 111,
+    "seed": 49
+   }
+  },
+  {
+   "i": 7,
+   "start": 32.429,
+   "end": 36.786,
+   "spec": {
+    "type": "chat",
+    "title": "CARL LOG",
+    "header": "Carl",
+    "messages": [
+     {
+      "from": "them",
+      "text": "At 3:50 PM, I saw sand still running down."
+     },
+     {
+      "from": "me",
+      "text": "Are you sure?"
+     }
+    ],
+    "banner": "CARL LOGGED",
+    "banner_sub": "Saw sand at 3:50 PM",
+    "frames": 105,
+    "seed": 43
+   }
+  },
+  {
+   "i": 8,
+   "start": 36.786,
+   "end": 41.955,
+   "spec": {
+    "type": "phone",
+    "title": "INCIDENT REPORT",
+    "header": "Pinewick Lib",
+    "big_label": "DISCOVERY TIME",
+    "big_value": "4:00 PM",
+    "rows": [
+     {
+      "label": "Item",
+      "value": "Replica"
+     },
+     {
+      "label": "Status",
+      "value": "Original"
+     }
+    ],
+    "banner": "ALERT RAISED",
+    "banner_sub": "Discovered at 4:00 PM",
+    "frames": 124,
+    "seed": 43
+   }
+  },
+  {
+   "i": 9,
+   "start": 41.955,
+   "end": 46.641,
+   "spec": {
+    "type": "bars",
+    "title": "TIMELINE\nMINUTES",
+    "subtitle": "Minutes after 3:00 PM",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Bella",
+      "value": 20.0
+     },
+     {
+      "label": "End",
+      "value": 30.0
+     },
+     {
+      "label": "Carl",
+      "value": 50.0
+     }
+    ],
+    "hero": 2,
+    "frames": 112,
+    "seed": 43
+   }
+  },
+  {
+   "i": 10,
+   "start": 46.641,
+   "end": 50.407,
+   "spec": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "EVIDENCE LOG",
+    "name": "Analysis",
+    "display": "Impossible Statement Found",
+    "fill": 0.9,
+    "callouts": [
+     {
+      "label": "Physics",
+      "sub": "Sand stops at 3:30 PM"
+     },
+     {
+      "label": "Anomaly",
+      "sub": "Carl's 3:50 PM claim"
+     }
+    ],
+    "frames": 90,
+    "seed": 53
+   }
+  },
+  {
+   "i": 11,
+   "start": 50.407,
+   "end": 53.539,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "WHO SWAPPED",
+     "THE HOURGLASS?"
+    ],
+    "highlight": "SWAPPED",
+    "frames": 75,
+    "seed": 43
+   }
+  },
+  {
+   "i": 12,
+   "start": 53.539,
+   "end": 60.223,
+   "spec": {
+    "type": "objeto",
+    "object": "price_tag",
+    "title": "SOLVED",
+    "name": "Culprit",
+    "display": "CARL",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Carl's Lie",
+      "sub": "Sand stopped at 3:30 PM"
+     },
+     {
+      "label": "Proof",
+      "sub": "Could not run at 3:50 PM"
+     }
+    ],
+    "frames": 160,
+    "seed": 55
+   }
+  },
+  {
+   "i": 13,
+   "start": 60.223,
+   "end": 65.518,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "TIME RAN OUT",
+     "ON CARL"
+    ],
+    "highlight": "CARL",
+    "frames": 127,
+    "seed": 43
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "slot": 2,
+ "day": "2026-12-09",
+ "title": "Who Replaced the Library's Antique Brass Hourglass?",
+ "description": "An antique hourglass is stolen from the Pinewick Library display case. Analyze the staff statements to identify which timeline is physically impossible.\n\nThis video is a work of fiction for entertainment. The town, the characters and the events are invented, and any resemblance to real people or cases is coincidental. Script, 3D scenes and narration were produced with the help of AI tools.\n\n#shorts #mystery #riddle",
+ "tags": [
+  "mystery",
+  "puzzle",
+  "whodunit",
+  "brainteaser",
+  "cozy mystery",
+  "pinewick",
+  "logic puzzle",
+  "detective",
+  "riddle",
+  "library mystery"
+ ],
+ "topic": "Pinewick Library swap mystery solved by hourglass flow duration",
+ "roteiro_title": "The Antique Hourglass Swap",
+ "qa": {
+  "ok": true,
+  "duracao": 65.52,
+  "problemas": [],
+  "avisos": []
+ },
+ "tomadas": [
+  "news",
+  "objeto",
+  "phone",
+  "chat",
+  "receipt",
+  "chat",
+  "objeto",
+  "chat",
+  "phone",
+  "bars",
+  "objeto",
+  "quote",
+  "objeto",
+  "quote"
+ ],
+ "narracao": [
+  "At 4:00 PM, Pinewick Library's 30-minute brass hourglass was swapped.",
+  "The display holds a single antique 30-minute brass hourglass.",
+  "Three staff members were near the display case that afternoon.",
+  "Alan the clerk says he flipped the 30-minute hourglass at 3:00 PM sharp.",
+  "A 30-minute flip at 3:00 PM means the sand stops flowing at 3:30 PM.",
+  "Bella the binder claims she saw sand running at 3:20 PM.",
+  "At 3:20 PM, 20 minutes had passed, so sand should still be running.",
+  "Carl the janitor claims he saw sand still running at 3:50 PM.",
+  "The theft was discovered at 4:00 PM when the glass replica was found.",
+  "Bella checked at 20 minutes, sand ends at 30, but Carl claimed 50 minutes.",
+  "One suspect made a physical claim that is completely impossible.",
+  "Pause here. Who swapped the library's brass hourglass?",
+  "Carl did it. Sand flipped at 3:00 PM stopped at 3:30 PM, not 3:50 PM.",
+  "When your alibi relies on running sand, make sure time is on your side."
+ ]
+}

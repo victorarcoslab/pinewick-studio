@@ -2,327 +2,320 @@
  "day": "2026-12-09",
  "slot": 1,
  "fps": 24,
- "total": 62.655,
+ "total": 63.886,
  "shots": [
   {
    "i": 0,
    "start": 0.0,
-   "end": 4.292,
+   "end": 4.922,
    "spec": {
     "type": "news",
     "paper": {
      "headline": [
-      "BAKERY STAND",
-      "VANISHES IN",
-      "PINEWICK"
+      "GOLD MEDAL",
+      "VANISHES AT",
+      "PINEWICK HIGH"
      ],
-     "circle": "VANISHES",
-     "sub": "$4,000 cake stand stolen at 6:00 PM."
+     "circle": "VANISHES AT",
+     "sub": "A $5,000 medal disappeared from a locked display case."
     },
-    "frames": 103,
+    "frames": 118,
     "seed": 0
    }
   },
   {
    "i": 1,
-   "start": 4.292,
-   "end": 8.881,
+   "start": 4.922,
+   "end": 9.986,
    "spec": {
-    "type": "phone",
-    "title": "POWER LOG",
-    "header": "MAIN GRID",
-    "big_label": "OUTAGE TIME",
-    "big_value": "10 MINS",
-    "rows": [
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "DISPLAY CASE CLOCK",
+    "name": "TROPHY CASE",
+    "display": "4:00",
+    "fill": 0.5,
+    "callouts": [
      {
-      "label": "Power Off",
-      "value": "5:30 PM"
+      "label": "HANDS FROZEN",
+      "sub": "Stuck permanently at 4:00 PM"
      },
      {
-      "label": "Power On",
-      "value": "5:40 PM"
+      "label": "STATUS",
+      "sub": "Non-functional clock"
      }
     ],
-    "banner": "Grid Alert",
-    "banner_sub": "Outage recorded 5:30-5:40 PM",
-    "frames": 110,
-    "seed": 0
+    "frames": 122,
+    "seed": 1
    }
   },
   {
    "i": 2,
-   "start": 8.881,
-   "end": 13.773,
+   "start": 9.986,
+   "end": 14.137,
    "spec": {
-    "type": "objeto",
-    "object": "alarm_clock",
-    "title": "BAKERY WALL CLOCK",
-    "name": "Wall Clock",
-    "display": "5:30 PM",
-    "fill": 0.5,
-    "callouts": [
+    "type": "phone",
+    "title": "KEYCARD LOG",
+    "header": "Pinewick High",
+    "big_label": "Total Holders",
+    "big_value": "3",
+    "rows": [
      {
-      "label": "Plug-In Model",
-      "sub": "No battery backup"
+      "label": "Hallway Access",
+      "value": "3 Keys"
      },
      {
-      "label": "Status",
-      "sub": "Paused at 5:30 PM"
+      "label": "Active Status",
+      "value": "Verified"
      }
     ],
-    "frames": 117,
-    "seed": 2
+    "banner": "Security Log",
+    "banner_sub": "3 staff members present",
+    "frames": 100,
+    "seed": 0
    }
   },
   {
    "i": 3,
-   "start": 13.773,
-   "end": 18.472,
+   "start": 14.137,
+   "end": 18.452,
    "spec": {
-    "type": "quote",
-    "lines": [
-     "WALL CLOCK",
-     "RUNS 10 MINS",
-     "BEHIND TIME"
+    "type": "chat",
+    "title": "JANITOR LOG",
+    "header": "Arthur",
+    "messages": [
+     {
+      "from": "them",
+      "text": "I unlocked the hall doors at 3:30 PM."
+     },
+     {
+      "from": "me",
+      "text": "Was anyone else around?"
+     }
     ],
-    "highlight": "BEHIND",
-    "frames": 113,
+    "banner": "Arthur - Janitor",
+    "banner_sub": "Unlocked doors at 3:30 PM",
+    "frames": 104,
     "seed": 0
    }
   },
   {
    "i": 4,
-   "start": 18.472,
-   "end": 22.32,
+   "start": 18.452,
+   "end": 23.052,
    "spec": {
-    "type": "chat",
-    "title": "SUSPECT LOG",
-    "header": "Pinewick PD",
-    "messages": [
+    "type": "receipt",
+    "store": "PINEWICK SCHOOL",
+    "items": [
      {
-      "from": "them",
-      "text": "Three suspects inside bakery before closing."
+      "label": "Hallway Patrol",
+      "value": "4:15 PM"
+     },
+     {
+      "label": "Staff Badge",
+      "value": "ID-402"
+     },
+     {
+      "label": "Patrol Check",
+      "value": "Passed"
      }
     ],
-    "banner": "Case File",
-    "banner_sub": "3 Suspects Identified",
-    "frames": 92,
+    "total_label": "Time",
+    "total_value": "4:15 PM",
+    "frames": 110,
     "seed": 0
    }
   },
   {
    "i": 5,
-   "start": 22.32,
-   "end": 27.408,
+   "start": 23.052,
+   "end": 27.525,
    "spec": {
-    "type": "receipt",
-    "store": "Pinewick Bakery",
-    "items": [
+    "type": "objeto",
+    "object": "notebook",
+    "title": "COACH ALIBI",
+    "name": "Clara",
+    "display": "Inspected hallway at 4:30 PM",
+    "fill": 0.8,
+    "callouts": [
      {
-      "label": "Frosting Log",
-      "value": "5:30 PM"
+      "label": "STATEMENT",
+      "sub": "Checked hall at 4:30 PM"
      },
      {
-      "label": "Station Clear",
-      "value": "5:30 PM"
+      "label": "ENTRY",
+      "sub": "Log signed by Clara"
      }
     ],
-    "total_label": "STATUS",
-    "total_value": "CLEARED",
-    "frames": 122,
-    "seed": 0
+    "frames": 107,
+    "seed": 5
    }
   },
   {
    "i": 6,
-   "start": 27.408,
-   "end": 32.091,
+   "start": 27.525,
+   "end": 33.756,
    "spec": {
     "type": "phone",
-    "title": "DELIVERY LOG",
-    "header": "MARK DRIVER",
-    "big_label": "FLOUR DROP",
-    "big_value": "5:20 PM",
+    "title": "GYM LOG",
+    "header": "Arthur",
+    "big_label": "Cleaning Shift",
+    "big_value": "3:30 PM",
     "rows": [
      {
-      "label": "Drop Off",
-      "value": "5:20 PM"
+      "label": "Shift End",
+      "value": "4:45 PM"
      },
      {
-      "label": "Departure",
-      "value": "5:25 PM"
+      "label": "Area Verified",
+      "value": "Gymnasium"
      }
     ],
-    "banner": "Delivery Notice",
-    "banner_sub": "Unloaded at 5:20 PM",
-    "frames": 112,
+    "banner": "Log Verified",
+    "banner_sub": "Present in gym",
+    "frames": 150,
     "seed": 0
    }
   },
   {
    "i": 7,
-   "start": 32.091,
-   "end": 35.933,
+   "start": 33.756,
+   "end": 38.77,
    "spec": {
     "type": "chat",
-    "title": "INTERVIEW",
-    "header": "Leo Tailor",
+    "title": "CAFETERIA LOG",
+    "header": "Beatrix",
     "messages": [
      {
-      "from": "me",
-      "text": "When did you enter the shop?"
+      "from": "them",
+      "text": "I bought tea at 4:15 PM."
      },
      {
-      "from": "them",
-      "text": "At 5:50 PM. I looked right at the wall clock."
+      "from": "me",
+      "text": "Receipt confirmed."
      }
     ],
-    "banner": "Leo (Tailor)",
-    "banner_sub": "Claims 5:50 PM clock read",
-    "frames": 92,
+    "banner": "Verified Receipt",
+    "banner_sub": "Paid at 4:15 PM",
+    "frames": 120,
     "seed": 0
    }
   },
   {
    "i": 8,
-   "start": 35.933,
-   "end": 40.49,
+   "start": 38.77,
+   "end": 43.621,
    "spec": {
     "type": "objeto",
-    "object": "notebook",
-    "title": "LEO STATEMENT",
-    "name": "Leo Tailor",
-    "display": "Saw 5:50 PM on wall clock",
-    "fill": 0.7,
+    "object": "price_tag",
+    "title": "ALIBI DETAIL",
+    "name": "Clara",
+    "display": "4:30 PM",
+    "fill": 0.5,
     "callouts": [
      {
-      "label": "Arrived",
-      "sub": "5:50 PM real time"
+      "label": "CLOCK TIME",
+      "sub": "Claims clock read 4:30 PM"
      },
      {
-      "label": "Clock Read",
-      "sub": "Exact 5:50 PM display"
+      "label": "DETAIL",
+      "sub": "Alibi claim by coach"
      }
     ],
-    "frames": 109,
+    "frames": 116,
     "seed": 8
    }
   },
   {
    "i": 9,
-   "start": 40.49,
-   "end": 44.097,
+   "start": 43.621,
+   "end": 47.79,
    "spec": {
-    "type": "receipt",
-    "store": "Pinewick Bakery",
-    "items": [
-     {
-      "label": "Door Lock",
-      "value": "6:00 PM"
-     },
-     {
-      "label": "Display Check",
-      "value": "Empty"
-     }
-    ],
-    "total_label": "CLOSED",
-    "total_value": "6:00 PM",
-    "frames": 87,
+    "type": "news",
+    "paper": {
+     "headline": [
+      "IMPOSSIBLE",
+      "STATEMENT IN",
+      "THE ALIBI"
+     ],
+     "circle": "IMPOSSIBLE",
+     "sub": "One detail completely undermines the story."
+    },
+    "frames": 100,
     "seed": 0
    }
   },
   {
    "i": 10,
-   "start": 44.097,
-   "end": 48.46,
+   "start": 47.79,
+   "end": 51.289,
    "spec": {
-    "type": "bars",
-    "title": "CLOCK VS REAL\nTIME AT 5:50",
-    "subtitle": "Minutes past 5:00 PM",
-    "fmt": "{:,}",
-    "items": [
-     {
-      "label": "Real",
-      "value": 50.0
-     },
-     {
-      "label": "Clock",
-      "value": 40.0
-     }
+    "type": "quote",
+    "lines": [
+     "PAUSE HERE",
+     "WHO STOLE THE",
+     "MEDAL?"
     ],
-    "hero": 1,
-    "frames": 105,
+    "highlight": "WHO",
+    "frames": 84,
     "seed": 0
    }
   },
   {
    "i": 11,
-   "start": 48.46,
-   "end": 52.68,
+   "start": 51.289,
+   "end": 53.764,
    "spec": {
-    "type": "objeto",
-    "object": "price_tag",
-    "title": "CAKE STAND",
-    "name": "Display Stand",
-    "display": "$4,000",
-    "fill": 0.9,
-    "callouts": [
+    "type": "chat",
+    "title": "CASE SOLVED",
+    "header": "Clara",
+    "messages": [
      {
-      "label": "Case Unlocked",
-      "sub": "During 10-min outage"
+      "from": "me",
+      "text": "Clara is the culprit."
      },
      {
-      "label": "Stolen Item",
-      "sub": "Brass Cake Stand"
+      "from": "them",
+      "text": "She faked the time!"
      }
     ],
-    "frames": 101,
-    "seed": 11
+    "banner": "Suspect Caught",
+    "banner_sub": "Fabricated alibi detail",
+    "frames": 59,
+    "seed": 0
    }
   },
   {
    "i": 12,
-   "start": 52.68,
-   "end": 56.703,
+   "start": 53.764,
+   "end": 58.954,
    "spec": {
-    "type": "phone",
-    "title": "DECISION TIME",
-    "header": "CASE SOLVER",
-    "big_label": "SUSPECTS",
-    "big_value": "3 CHOICES",
-    "rows": [
-     {
-      "label": "Clara",
-      "value": "Decorator"
-     },
-     {
-      "label": "Mark",
-      "value": "Driver"
-     },
-     {
-      "label": "Leo",
-      "value": "Tailor"
-     }
-    ],
-    "banner": "Final Question",
-    "banner_sub": "Who stole the stand?",
-    "frames": 97,
+    "type": "news",
+    "paper": {
+     "headline": [
+      "FROZEN CLOCK",
+      "EXPOSES LIE",
+      "AT 4:00 PM"
+     ],
+     "circle": "FROZEN CLOCK",
+     "sub": "The clock inside was stuck at 4:00 PM all month."
+    },
+    "frames": 125,
     "seed": 0
    }
   },
   {
    "i": 13,
-   "start": 56.703,
-   "end": 62.655,
+   "start": 58.954,
+   "end": 63.886,
    "spec": {
     "type": "quote",
     "lines": [
-     "LEO LIED ABOUT",
-     "THE CLOCK TIME",
-     "HE IS THIEF"
+     "FROZEN CLOCKS",
+     "NEVER LIE AT",
+     "PINEWICK"
     ],
-    "highlight": "LIED",
-    "frames": 143,
+    "highlight": "NEVER",
+    "frames": 118,
     "seed": 0
    }
   }

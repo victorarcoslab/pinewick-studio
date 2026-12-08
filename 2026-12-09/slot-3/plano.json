@@ -1,0 +1,332 @@
+{
+ "day": "2026-12-09",
+ "slot": 3,
+ "fps": 24,
+ "total": 64.269,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 5.136,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "GALA RECEIPT",
+      "EXPOSED AS",
+      "TOTAL FAKE"
+     ],
+     "circle": "FAKE",
+     "sub": "History experts are stunned as the 1892 Gala receipt is proven fake."
+    },
+    "frames": 123,
+    "seed": 167
+   }
+  },
+  {
+   "i": 1,
+   "start": 5.136,
+   "end": 9.582,
+   "spec": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "Museum Archive",
+    "name": "Gala 1892",
+    "display": "$0",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Signed",
+      "sub": "Silas Pine"
+     },
+     {
+      "label": "Date",
+      "sub": "Dec 1892"
+     }
+    ],
+    "frames": 107,
+    "seed": 168
+   }
+  },
+  {
+   "i": 2,
+   "start": 9.582,
+   "end": 14.364,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "$10,000",
+     "TAX CREDIT",
+     "AT STAKE"
+    ],
+    "highlight": "CREDIT",
+    "frames": 115,
+    "seed": 167
+   }
+  },
+  {
+   "i": 3,
+   "start": 14.364,
+   "end": 18.28,
+   "spec": {
+    "type": "chat",
+    "title": "Archivist",
+    "header": "Clara",
+    "messages": [
+     {
+      "from": "them",
+      "text": "I just logged it into the system."
+     },
+     {
+      "from": "me",
+      "text": "Did you check the dates?"
+     }
+    ],
+    "banner": "New Archive Entry",
+    "banner_sub": "Gala Receipt 1892",
+    "frames": 94,
+    "seed": 167
+   }
+  },
+  {
+   "i": 4,
+   "start": 18.28,
+   "end": 22.122,
+   "spec": {
+    "type": "objeto",
+    "object": "price_tag",
+    "title": "Reward Amount",
+    "name": "Tax Credit",
+    "display": "$10,000",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Value",
+      "sub": "Grant Credit"
+     }
+    ],
+    "frames": 92,
+    "seed": 171
+   }
+  },
+  {
+   "i": 5,
+   "start": 22.122,
+   "end": 26.672,
+   "spec": {
+    "type": "chat",
+    "title": "Donor",
+    "header": "Simon",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Found it in Grandpa's 1892 diary!"
+     }
+    ],
+    "banner": "Tax Credit Application",
+    "banner_sub": "Status: Reviewing",
+    "frames": 109,
+    "seed": 167
+   }
+  },
+  {
+   "i": 6,
+   "start": 26.672,
+   "end": 30.912,
+   "spec": {
+    "type": "objeto",
+    "object": "candle",
+    "title": "Expert Opinion",
+    "name": "Arthur",
+    "display": "",
+    "fill": 0.8,
+    "callouts": [
+     {
+      "label": "Expert",
+      "sub": "Restoration Pro"
+     },
+     {
+      "label": "Status",
+      "sub": "Verified 1890s Ink"
+     }
+    ],
+    "frames": 102,
+    "seed": 173
+   }
+  },
+  {
+   "i": 7,
+   "start": 30.912,
+   "end": 34.93,
+   "spec": {
+    "type": "receipt",
+    "store": "General Store",
+    "items": [
+     {
+      "label": "Lace",
+      "value": "$15.00"
+     },
+     {
+      "label": "20 Bulbs",
+      "value": "$20.00"
+     },
+     {
+      "label": "Fruit Punch",
+      "value": "$10.00"
+     }
+    ],
+    "total_label": "Total",
+    "total_value": "$45.00",
+    "frames": 96,
+    "seed": 167
+   }
+  },
+  {
+   "i": 8,
+   "start": 34.93,
+   "end": 38.875,
+   "spec": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "Town Archives",
+    "name": "History Book",
+    "display": "The town stayed dark until 1895.",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Timeline",
+      "sub": "Pinewick Records"
+     }
+    ],
+    "frames": 95,
+    "seed": 175
+   }
+  },
+  {
+   "i": 9,
+   "start": 38.875,
+   "end": 43.762,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "POWER PLANT",
+      "NOW OPEN",
+      "YEAR 1895"
+     ],
+     "circle": "1895",
+     "sub": "The Pinewick Gazette archives confirm the date of the first power."
+    },
+    "frames": 117,
+    "seed": 167
+   }
+  },
+  {
+   "i": 10,
+   "start": 43.762,
+   "end": 47.702,
+   "spec": {
+    "type": "bars",
+    "title": "PINEWICK\nHISTORY",
+    "subtitle": "Infrastructure Timeline",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Park",
+      "value": 1890.0
+     },
+     {
+      "label": "Power",
+      "value": 1895.0
+     },
+     {
+      "label": "Train",
+      "value": 1898.0
+     }
+    ],
+    "hero": 1,
+    "frames": 95,
+    "seed": 167
+   }
+  },
+  {
+   "i": 11,
+   "start": 47.702,
+   "end": 51.516,
+   "spec": {
+    "type": "objeto",
+    "object": "coin_jar",
+    "title": "Historical Fact",
+    "name": "Simon",
+    "display": "$0",
+    "fill": 0.1,
+    "callouts": [
+     {
+      "label": "Mistake",
+      "sub": "3-Year Gap"
+     },
+     {
+      "label": "The Lie",
+      "sub": "1892 vs 1895"
+     }
+    ],
+    "frames": 92,
+    "seed": 178
+   }
+  },
+  {
+   "i": 12,
+   "start": 51.516,
+   "end": 55.996,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "PAUSE HERE",
+     "WHO FORGED",
+     "THE RECEIPT?"
+    ],
+    "highlight": "FORGED",
+    "frames": 108,
+    "seed": 167
+   }
+  },
+  {
+   "i": 13,
+   "start": 55.996,
+   "end": 60.195,
+   "spec": {
+    "type": "phone",
+    "title": "Banking App",
+    "header": "Simon P.",
+    "big_label": "Balance",
+    "big_value": "$0",
+    "rows": [
+     {
+      "label": "Tax Credit",
+      "value": "DENIED"
+     }
+    ],
+    "banner": "Alert",
+    "banner_sub": "Credit Denied: Fraud",
+    "frames": 101,
+    "seed": 167
+   }
+  },
+  {
+   "i": 14,
+   "start": 60.195,
+   "end": 64.269,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "A BRIGHT IDEA",
+     "CANNOT HIDE",
+     "A DARK LIE"
+    ],
+    "highlight": "DARK",
+    "frames": 98,
+    "seed": 167
+   }
+  }
+ ]
+}

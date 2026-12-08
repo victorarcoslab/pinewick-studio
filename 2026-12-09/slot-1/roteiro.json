@@ -1,290 +1,283 @@
 {
- "topic": "The Bakery Clock Lie",
- "title": "Who Stole the $4,000 Bakery Stand?",
- "character": "Detective, Narrator",
- "retention_devices": "Peak at beat 11 showing real time versus lagged clock time; re-hooks open at beat 2 (power outage lock vulnerability) and beat 8 (Leo's specific clock statement).",
+ "topic": "A stolen $5,000 gold medal from a locked display case exposed by a frozen clock alibi",
+ "title": "The $5,000 School Trophy Heist",
+ "character": "Detective Viewer",
+ "retention_devices": "Peak is at Beat 10 when the impossible alibi detail is highlighted, re-hooks open at Beat 3 and Beat 9",
  "beats": [
   {
-   "say": "Pinewick Bakery’s four thousand dollar cake stand vanished yesterday.",
-   "emotion": "intrigue",
+   "say": "At 5:00 PM, a $5,000 gold medal vanished.",
+   "emotion": "mysterious",
    "shot": {
     "type": "news",
     "paper": {
      "headline": [
-      "BAKERY STAND",
-      "VANISHES IN",
-      "PINEWICK"
+      "GOLD MEDAL",
+      "VANISHES AT",
+      "PINEWICK HIGH"
      ],
-     "circle": "VANISHES",
-     "sub": "$4,000 cake stand stolen at 6:00 PM."
+     "circle": "VANISHES AT",
+     "sub": "A $5,000 medal disappeared from a locked display case."
     }
    }
   },
   {
-   "say": "The display lock opened during a ten minute power outage at five thirty.",
-   "emotion": "curious",
-   "shot": {
-    "type": "phone",
-    "title": "POWER LOG",
-    "header": "MAIN GRID",
-    "big_label": "OUTAGE TIME",
-    "big_value": "10 MINS",
-    "rows": [
-     {
-      "label": "Power Off",
-      "value": "5:30 PM"
-     },
-     {
-      "label": "Power On",
-      "value": "5:40 PM"
-     }
-    ],
-    "banner": "Grid Alert",
-    "banner_sub": "Outage recorded 5:30-5:40 PM"
-   }
-  },
-  {
-   "say": "The bakery’s plug-in wall clock paused during the outage without battery backup.",
-   "emotion": "analytical",
+   "say": "The locked case contained the medal and a clock frozen at 4:00 PM.",
+   "emotion": "focused",
    "shot": {
     "type": "objeto",
     "object": "alarm_clock",
-    "title": "BAKERY WALL CLOCK",
-    "name": "Wall Clock",
-    "display": "5:30 PM",
+    "title": "DISPLAY CASE CLOCK",
+    "name": "TROPHY CASE",
+    "display": "4:00",
     "fill": 0.5,
     "callouts": [
      {
-      "label": "Plug-In Model",
-      "sub": "No battery backup"
+      "label": "HANDS FROZEN",
+      "sub": "Stuck permanently at 4:00 PM"
      },
      {
-      "label": "Status",
-      "sub": "Paused at 5:30 PM"
+      "label": "STATUS",
+      "sub": "Non-functional clock"
      }
     ]
    }
   },
   {
-   "say": "That outage left the clock lagging exactly ten minutes behind real time.",
-   "emotion": "tense",
-   "shot": {
-    "type": "quote",
-    "lines": [
-     "WALL CLOCK",
-     "RUNS 10 MINS",
-     "BEHIND TIME"
-    ],
-    "highlight": "BEHIND"
-   }
-  },
-  {
-   "say": "Three suspects were in the bakery before closing time at six.",
-   "emotion": "focused",
-   "shot": {
-    "type": "chat",
-    "title": "SUSPECT LOG",
-    "header": "Pinewick PD",
-    "messages": [
-     {
-      "from": "them",
-      "text": "Three suspects inside bakery before closing."
-     }
-    ],
-    "banner": "Case File",
-    "banner_sub": "3 Suspects Identified"
-   }
-  },
-  {
-   "say": "Clara, the decorator, said she frosted cupcakes until her five thirty break.",
-   "emotion": "neutral",
-   "shot": {
-    "type": "receipt",
-    "store": "Pinewick Bakery",
-    "items": [
-     {
-      "label": "Frosting Log",
-      "value": "5:30 PM"
-     },
-     {
-      "label": "Station Clear",
-      "value": "5:30 PM"
-     }
-    ],
-    "total_label": "STATUS",
-    "total_value": "CLEARED"
-   }
-  },
-  {
-   "say": "Mark, the delivery driver, said he dropped flour boxes at five twenty.",
-   "emotion": "calm",
-   "shot": {
-    "type": "phone",
-    "title": "DELIVERY LOG",
-    "header": "MARK DRIVER",
-    "big_label": "FLOUR DROP",
-    "big_value": "5:20 PM",
-    "rows": [
-     {
-      "label": "Drop Off",
-      "value": "5:20 PM"
-     },
-     {
-      "label": "Departure",
-      "value": "5:25 PM"
-     }
-    ],
-    "banner": "Delivery Notice",
-    "banner_sub": "Unloaded at 5:20 PM"
-   }
-  },
-  {
-   "say": "Leo, the tailor, claimed he walked in at five fifty real time.",
+   "say": "Exactly 3 staff members held keys to the hallway that afternoon.",
    "emotion": "suspicious",
    "shot": {
+    "type": "phone",
+    "title": "KEYCARD LOG",
+    "header": "Pinewick High",
+    "big_label": "Total Holders",
+    "big_value": "3",
+    "rows": [
+     {
+      "label": "Hallway Access",
+      "value": "3 Keys"
+     },
+     {
+      "label": "Active Status",
+      "value": "Verified"
+     }
+    ],
+    "banner": "Security Log",
+    "banner_sub": "3 staff members present"
+   }
+  },
+  {
+   "say": "Arthur the janitor says he unlocked the hall doors at 3:30 PM.",
+   "emotion": "calm",
+   "shot": {
     "type": "chat",
-    "title": "INTERVIEW",
-    "header": "Leo Tailor",
+    "title": "JANITOR LOG",
+    "header": "Arthur",
     "messages": [
      {
-      "from": "me",
-      "text": "When did you enter the shop?"
+      "from": "them",
+      "text": "I unlocked the hall doors at 3:30 PM."
      },
      {
-      "from": "them",
-      "text": "At 5:50 PM. I looked right at the wall clock."
+      "from": "me",
+      "text": "Was anyone else around?"
      }
     ],
-    "banner": "Leo (Tailor)",
-    "banner_sub": "Claims 5:50 PM clock read"
+    "banner": "Arthur - Janitor",
+    "banner_sub": "Unlocked doors at 3:30 PM"
    }
   },
   {
-   "say": "Leo insisted the wall clock read exactly five fifty when he entered.",
-   "emotion": "dramatic",
-   "shot": {
-    "type": "objeto",
-    "object": "notebook",
-    "title": "LEO STATEMENT",
-    "name": "Leo Tailor",
-    "display": "Saw 5:50 PM on wall clock",
-    "fill": 0.7,
-    "callouts": [
-     {
-      "label": "Arrived",
-      "sub": "5:50 PM real time"
-     },
-     {
-      "label": "Clock Read",
-      "sub": "Exact 5:50 PM display"
-     }
-    ]
-   }
-  },
-  {
-   "say": "The manager locked the main bakery doors at six o'clock sharp.",
-   "emotion": "serious",
+   "say": "Beatrix the teacher claims she walked past the case at 4:15 PM.",
+   "emotion": "thoughtful",
    "shot": {
     "type": "receipt",
-    "store": "Pinewick Bakery",
+    "store": "PINEWICK SCHOOL",
     "items": [
      {
-      "label": "Door Lock",
-      "value": "6:00 PM"
+      "label": "Hallway Patrol",
+      "value": "4:15 PM"
      },
      {
-      "label": "Display Check",
-      "value": "Empty"
+      "label": "Staff Badge",
+      "value": "ID-402"
+     },
+     {
+      "label": "Patrol Check",
+      "value": "Passed"
      }
     ],
-    "total_label": "CLOSED",
-    "total_value": "6:00 PM"
+    "total_label": "Time",
+    "total_value": "4:15 PM"
    }
   },
   {
-   "say": "At real time five fifty, the wall clock displayed five forty.",
-   "emotion": "revelation",
-   "shot": {
-    "type": "bars",
-    "title": "CLOCK VS REAL\nTIME AT 5:50",
-    "subtitle": "Minutes past 5:00 PM",
-    "fmt": "{:,}",
-    "items": [
-     {
-      "label": "Real",
-      "value": 50.0
-     },
-     {
-      "label": "Clock",
-      "value": 40.0
-     }
-    ],
-    "hero": 1
-   }
-  },
-  {
-   "say": "If the wall clock read five fifty, real time was six o'clock.",
+   "say": "Clara the coach insists she inspected the hallway at 4:30 PM.",
    "emotion": "intense",
    "shot": {
     "type": "objeto",
-    "object": "price_tag",
-    "title": "CAKE STAND",
-    "name": "Display Stand",
-    "display": "$4,000",
-    "fill": 0.9,
+    "object": "notebook",
+    "title": "COACH ALIBI",
+    "name": "Clara",
+    "display": "Inspected hallway at 4:30 PM",
+    "fill": 0.8,
     "callouts": [
      {
-      "label": "Case Unlocked",
-      "sub": "During 10-min outage"
+      "label": "STATEMENT",
+      "sub": "Checked hall at 4:30 PM"
      },
      {
-      "label": "Stolen Item",
-      "sub": "Brass Cake Stand"
+      "label": "ENTRY",
+      "sub": "Log signed by Clara"
      }
     ]
    }
   },
   {
-   "say": "Pause here and name your suspect. Who stole the cake stand?",
-   "emotion": "challenging",
+   "say": "Security logs confirm Arthur cleaned the gym from 3:30 PM to 4:45 PM.",
+   "emotion": "analytical",
    "shot": {
     "type": "phone",
-    "title": "DECISION TIME",
-    "header": "CASE SOLVER",
-    "big_label": "SUSPECTS",
-    "big_value": "3 CHOICES",
+    "title": "GYM LOG",
+    "header": "Arthur",
+    "big_label": "Cleaning Shift",
+    "big_value": "3:30 PM",
     "rows": [
      {
-      "label": "Clara",
-      "value": "Decorator"
+      "label": "Shift End",
+      "value": "4:45 PM"
      },
      {
-      "label": "Mark",
-      "value": "Driver"
-     },
-     {
-      "label": "Leo",
-      "value": "Tailor"
+      "label": "Area Verified",
+      "value": "Gymnasium"
      }
     ],
-    "banner": "Final Question",
-    "banner_sub": "Who stole the stand?"
+    "banner": "Log Verified",
+    "banner_sub": "Present in gym"
    }
   },
   {
-   "say": "Leo lied! The wall clock read five forty at five fifty, not fifty-fifty.",
-   "emotion": "triumphant",
+   "say": "Beatrix had a cafeteria receipt proving she bought tea at 4:15 PM.",
+   "emotion": "surprised",
+   "shot": {
+    "type": "chat",
+    "title": "CAFETERIA LOG",
+    "header": "Beatrix",
+    "messages": [
+     {
+      "from": "them",
+      "text": "I bought tea at 4:15 PM."
+     },
+     {
+      "from": "me",
+      "text": "Receipt confirmed."
+     }
+    ],
+    "banner": "Verified Receipt",
+    "banner_sub": "Paid at 4:15 PM"
+   }
+  },
+  {
+   "say": "Clara claims she glanced into the case and saw 4:30 PM on the clock.",
+   "emotion": "curious",
+   "shot": {
+    "type": "objeto",
+    "object": "price_tag",
+    "title": "ALIBI DETAIL",
+    "name": "Clara",
+    "display": "4:30 PM",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "CLOCK TIME",
+      "sub": "Claims clock read 4:30 PM"
+     },
+     {
+      "label": "DETAIL",
+      "sub": "Alibi claim by coach"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The detective immediately spotted a fatal flaw in her alibi statement.",
+   "emotion": "tense",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "IMPOSSIBLE",
+      "STATEMENT IN",
+      "THE ALIBI"
+     ],
+     "circle": "IMPOSSIBLE",
+     "sub": "One detail completely undermines the story."
+    }
+   }
+  },
+  {
+   "say": "Pause here. Who stole the $5,000 gold medal?",
+   "emotion": "dramatic",
    "shot": {
     "type": "quote",
     "lines": [
-     "LEO LIED ABOUT",
-     "THE CLOCK TIME",
-     "HE IS THIEF"
+     "PAUSE HERE",
+     "WHO STOLE THE",
+     "MEDAL?"
     ],
-    "highlight": "LIED"
+    "highlight": "WHO"
+   }
+  },
+  {
+   "say": "Clara the coach is the guilty thief.",
+   "emotion": "triumphant",
+   "shot": {
+    "type": "chat",
+    "title": "CASE SOLVED",
+    "header": "Clara",
+    "messages": [
+     {
+      "from": "me",
+      "text": "Clara is the culprit."
+     },
+     {
+      "from": "them",
+      "text": "She faked the time!"
+     }
+    ],
+    "banner": "Suspect Caught",
+    "banner_sub": "Fabricated alibi detail"
+   }
+  },
+  {
+   "say": "The clock inside the display case was stuck at 4:00 PM all month.",
+   "emotion": "satisfied",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "FROZEN CLOCK",
+      "EXPOSES LIE",
+      "AT 4:00 PM"
+     ],
+     "circle": "FROZEN CLOCK",
+     "sub": "The clock inside was stuck at 4:00 PM all month."
+    }
+   }
+  },
+  {
+   "say": "Clara invented a clock time that was physically impossible to see.",
+   "emotion": "wry",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "FROZEN CLOCKS",
+     "NEVER LIE AT",
+     "PINEWICK"
+    ],
+    "highlight": "NEVER"
    }
   }
  ],
- "words": 163,
+ "words": 156,
  "angulo": "something vanishes from a locked or watched place in Pinewick (bakery, library, school) and a time on a clock gives the culprit away"
 }
