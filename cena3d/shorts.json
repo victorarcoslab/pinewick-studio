@@ -1,0 +1,66 @@
+{
+ "ativo": true,
+ "canal": "Pinewick Mysteries",
+ "voz": "bf_emma",
+ "velocidade": 1.0,
+ "horarios_utc": [
+  "15:50",
+  "19:50",
+  "23:50"
+ ],
+ "tipos": [
+  "objeto",
+  "chat",
+  "news",
+  "receipt",
+  "phone",
+  "quote",
+  "bars"
+ ],
+ "objetos": [
+  "envelope",
+  "alarm_clock",
+  "notebook",
+  "mug",
+  "candle",
+  "hourglass",
+  "coin_jar",
+  "price_tag"
+ ],
+ "estilo": "You write for \"Pinewick Mysteries\", an English YouTube channel of original fair-play cozy mysteries set in the small fictional town of Pinewick (its bakery, library, bank, school, park, cafe, car dealer and clinic). The viewer is the detective: the narrator speaks to them directly. Audience: US/UK, 16-55, people who like puzzles and whodunits. Tone: cozy, wry, precise, a little theatrical, never grim. Each Short is ONE complete original case: a puzzling incident (a theft, a swap, a forgery, sabotage, a vanished object, a small-town secret), three or four suspects with motives and statements, clues planted in plain sight, at least two false trails that are honestly resolved, a clear challenge to the viewer before the final chapter (\"pause here and name your suspect\"), and a reveal that names the culprit and replays the exact clues that prove it. Rules: fair play is the law: every decisive clue is stated before the challenge, the solution follows by logic alone (no secret twin, no withheld information, no coincidence), exactly one suspect fits, and every time, date, amount and physical fact is internally consistent (where a \"numbers\" field is asked, put the full timeline there: who was where and when, amounts, ages, and the solution in one line); there is no recurring detective and townspeople are new in every story; cozy only: no murder, bodies, blood, weapons used on people, kidnapping, abuse, self-harm, nothing supernatural, no real people, brands, places or cases, no riddles copied from the internet, no unsolved endings; no contempt for any group, no politics; advertiser-friendly, no profanity.",
+ "regra_gancho": "- Beat 1 is the hook: 9 words or fewer, the puzzling incident stated as a fact with a time or an object (what vanished, where, when), and its\n  shot is \"news\" (the Pinewick town paper), \"objeto\" or \"chat\" (never \"quote\").\n- The narrator speaks to the viewer as the detective. Exactly three suspects with first names and jobs. Use \"news\" for the incident, \"chat\" for what suspects say (header = the suspect's first name), \"receipt\" for a till slip or a log that is a clue, \"notebook\" for the list of suspects or the timeline, alarm_clock for a key time, envelope, mug, candle, coin_jar or price_tag when that exact thing is a clue.\n- The second to last beat is the challenge (\"Pause here. Who did it?\") and the last beats name the culprit and replay the one clue that proves it. Use \"bars\" at most once.",
+ "regra_conteudo": "- Fair play: the decisive clue is shown before the challenge, exactly one suspect fits, every time and amount is consistent. Cozy only: a theft, a swap, a forgery, a vanished object; no violence, nothing supernatural, no real places or people.",
+ "regra_titulo": "the puzzle as a question the viewer wants to solve, no spoiler of the culprit",
+ "gancho_objeto": "envelope",
+ "gancho_display": "9:15",
+ "hashtags": "#shorts #mystery #riddle",
+ "tags_reserva": [
+  "mystery",
+  "whodunit",
+  "riddle"
+ ],
+ "tiktok_tags": "#mystery #whodunit #riddle #fyp",
+ "proibido": [
+  "murder",
+  "murdered",
+  "corpse",
+  "dead body",
+  "blood",
+  "kidnap",
+  "ghost",
+  "haunted",
+  "true story",
+  "based on a true"
+ ],
+ "aviso": "This video is a work of fiction for entertainment. The town, the characters and the events are invented, and any resemblance to real people or cases is coincidental. Script, 3D scenes and narration were produced with the help of AI tools.",
+ "angulos": [
+  "something vanishes from a locked or watched place in Pinewick (bakery, library, school) and a time on a clock gives the culprit away",
+  "a swap: a real thing replaced by a copy, and the small physical detail that could not be faked",
+  "a forged note, signature or receipt, and the detail in it that the forger could not have known",
+  "sabotage at a town contest (baking, gardening, quiz) and the alibi that breaks on one stated fact",
+  "money missing from a till or a charity jar, and the arithmetic of who could have taken exactly that amount",
+  "an anonymous letter or prank, and the one word or habit that points to its writer",
+  "a lost and found puzzle: an object returned in the wrong state, and what that proves about who had it"
+ ],
+ "sem_dinheiro": true
+}
