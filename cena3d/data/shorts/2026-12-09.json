@@ -1,0 +1,29 @@
+{
+ "day": "2026-12-09",
+ "videos": [
+  {
+   "slot": 1,
+   "id": "wddnw7mGrlA",
+   "title": "Who Stole the $5,000 Gold Medal from the Case?",
+   "topic": "A stolen $5,000 gold medal from a locked display case exposed by a frozen clock alibi",
+   "publish_at": "2026-12-09T15:50:00+00:00",
+   "estilo": "cena3d"
+  },
+  {
+   "slot": 2,
+   "id": "tDL8ulpU4dI",
+   "title": "Who Replaced the Library's Antique Brass Hourglass?",
+   "topic": "Pinewick Library swap mystery solved by hourglass flow duration",
+   "publish_at": "2026-12-09T19:50:00+00:00",
+   "estilo": "cena3d"
+  },
+  {
+   "slot": 3,
+   "id": "nCyeNVKg1Xo",
+   "title": "Who Forged Pinewick's $10,000 Historical Receipt?",
+   "topic": "The 1892 Winter Gala forgery",
+   "publish_at": "2026-12-09T23:50:00+00:00",
+   "estilo": "cena3d"
+  }
+ ]
+}
