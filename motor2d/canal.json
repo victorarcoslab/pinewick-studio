@@ -1,0 +1,39 @@
+{
+ "nome": "Pinewick Mysteries",
+ "nicho": "fair-play mini mysteries from the small town of Pinewick",
+ "ficcao": true,
+ "formato": "a cozy, light mystery (a missing pie, a swapped painting, a muddy footprint) with every clue on screen; the viewer can solve it; last line asks 'Who did it? Comment below.'",
+ "cenas": [
+  "clue",
+  "map",
+  "think",
+  "timer",
+  "react",
+  "versus",
+  "phone",
+  "number"
+ ],
+ "props": [
+  "footprint",
+  "key",
+  "magnifier",
+  "letter",
+  "clock",
+  "question",
+  "mask",
+  "cherry",
+  "egg",
+  "coffee",
+  "trophy",
+  "house"
+ ],
+ "categoria": 24,
+ "hashtags": [
+  "#mystery",
+  "#riddle",
+  "#pinewick"
+ ],
+ "ideias": "Pinewick is a quiet pine-forest town; recurring places: the bakery, the library, the lake.",
+ "voz": "am_michael",
+ "evitar": []
+}
