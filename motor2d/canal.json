@@ -34,6 +34,52 @@
   "#pinewick"
  ],
  "ideias": "Pinewick is a quiet pine-forest town; recurring places: the bakery, the library, the lake.",
- "voz": "am_michael",
- "evitar": []
+ "voz": "bf_emma",
+ "evitar": [],
+ "visual": {
+  "palette": {
+   "bg": "#E8EFE2",
+   "wall": "#DCE7D2",
+   "floor": "#C9B48A",
+   "capHi": "#FFB347",
+   "hair": "#B5542D",
+   "hairHi": "#D06A3C",
+   "cyan": "#8BC34A"
+  },
+  "host": {
+   "hair": "curly",
+   "glasses": true
+  },
+  "salas": [
+   "shelf",
+   "window"
+  ],
+  "capY": 1400,
+  "acentos": [
+   {
+    "shirt": "#2F6B3A",
+    "shirtShade": "#255630"
+   },
+   {
+    "shirt": "#8A4B2A",
+    "shirtShade": "#723D22"
+   },
+   {
+    "shirt": "#4A5D8A",
+    "shirtShade": "#3C4C72"
+   }
+  ],
+  "musica": {
+   "tipo": "tension",
+   "bpm": [
+    76,
+    84
+   ],
+   "tons": [
+    2,
+    4,
+    7
+   ]
+  }
+ }
 }
