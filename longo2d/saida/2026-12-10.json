@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-10",
+ "canal": "Pinewick Mysteries",
+ "status": "publicado",
+ "at": "2026-12-10T00:20:40+00:00",
+ "title": "Who Rigged the Sculpture Contest? Solve the Mystery",
+ "topic": "Deductive paper ink-transfer and time-stamped layering analysis",
+ "duration": 664.7,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "141.10: text and image show clerk returning at 01:10 PM, but narration states she was away until 01:15 PM",
+   "522.90: misspelled text \"KITCHER STAFF\" (should be \"KITCHEN STAFF\")"
+  ]
+ },
+ "words": 1734,
+ "minutos_de_maquina": 34.2,
+ "video_id": "F231mfZHC_E",
+ "url": "https://youtu.be/F231mfZHC_E",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
