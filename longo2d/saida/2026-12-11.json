@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-11",
+ "canal": "Pinewick Mysteries",
+ "status": "publicado",
+ "at": "2026-12-11T09:48:59+00:00",
+ "title": "Who Rigged the Pinewick Sculpture Vote?",
+ "topic": "Deductive paper-folding memory and lock-vent insertion geometry",
+ "duration": 676.9,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "25.35: text 'BRASS LOCK ON AN' is grammatically broken",
+   "549.25: comparison icons show '10 CM' vs '2.5 CM' but narration specifies a 3 cm maintenance vent",
+   "566.15: text says '3 CM VENT' while narration mentions a three centimeters wide vent, but previous frame said 2.5 cm"
+  ]
+ },
+ "words": 1782,
+ "minutos_de_maquina": 30.1,
+ "video_id": "zJN75XwDAWw",
+ "url": "https://youtu.be/zJN75XwDAWw",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
