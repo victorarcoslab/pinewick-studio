@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-12",
+ "canal": "Pinewick Mysteries",
+ "status": "publicado",
+ "at": "2026-12-12T06:39:23+00:00",
+ "title": "The Case of the Missing Golden Acorn: Can You Spot the Liar?",
+ "topic": "Deductive rainwater contamination analysis to dismantle a false weather alibi",
+ "duration": 635.5,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "7.95: pedestal shows a crown instead of the Golden Acorn trophy mentioned in narration",
+   "55.65: text 'HEAVY DOWNPOUR OF WIND' is garbled/nonsensical",
+   "71.55: image shows Detective Miller (red hair/glasses) instead of Miss Gable",
+   "151.05: clock face shows 1:55 while the text label says 3:20 PM",
+   "182.85: frame is empty/broken with placeholder text",
+   "214.65: clock face shows 1:55 while the text label says 3:20 PM",
+   "469.05: frame is empty/broken"
+  ]
+ },
+ "words": 1714,
+ "minutos_de_maquina": 26.0,
+ "video_id": "ohBqtvFBMEY",
+ "url": "https://youtu.be/ohBqtvFBMEY",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
