@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-13",
+ "canal": "Pinewick Mysteries",
+ "status": "publicado",
+ "at": "2026-12-13T05:18:19+00:00",
+ "title": "The Case of the Silent Dust: Who Swapped the $15,000 Vase?",
+ "topic": "Deductive surface dust patterns to expose a fabricated witness statement",
+ "duration": 626.8,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "54.95: mask icon contradicts kettle boiling narration",
+   "70.65: lightbulb icon contradicts historical display narration",
+   "86.35: coins icon contradicts plastic imitation narration",
+   "102.05: globe icon contradicts thief in the room narration",
+   "164.85: globe icon contradicts quiet basement narration",
+   "243.35: mask icon contradicts reaching towering shelf narration",
+   "416.05: lightbulb icon contradicts searching for scuff marks narration",
+   "557.35: keypad icon and 'HIDE THE SWITCH' text contradict books remaining aligned narration",
+   "604.45: lightbulb icon contradicts books remaining aligned narration"
+  ]
+ },
+ "words": 1873,
+ "minutos_de_maquina": 46.6,
+ "video_id": "xa0w95QcBok",
+ "url": "https://youtu.be/xa0w95QcBok",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
