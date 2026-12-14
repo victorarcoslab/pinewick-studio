@@ -2,8 +2,9 @@
  "nome": "Pinewick Mysteries",
  "nicho": "fair-play mini mysteries from the small town of Pinewick",
  "ficcao": true,
- "formato": "a cozy, light mystery (a missing pie, a swapped painting, a muddy footprint) with every clue on screen; the viewer can solve it; last line asks 'Who did it? Comment below.'",
+ "formato": "a cozy, light fair-play mystery in the small town of Pinewick where THE VIEWER is the detective: one odd or missing everyday object (a pie, a key, a muddy boot), three suspects with one visible clue each, every clue on screen; the last line asks 'Who did it? Comment below.'",
  "cenas": [
+  "hook",
   "clue",
   "map",
   "think",
@@ -81,5 +82,21 @@
     7
    ]
   }
+ },
+ "padrao": {
+  "medido_em": "2026-12-14",
+  "gancho": "Line 1 speaks to the viewer as the detective ('You have sixty seconds to solve this.') and scene 1 is clue with the missing or odd object itself.",
+  "titulos": [
+   "The Case of the Missing Golden Acorn",
+   "Can You Solve the Case of the Wet Umbrella?",
+   "Who Took the Last Blueberry Pie?"
+  ],
+  "titulo_max": 48,
+  "titulo_proibido": [
+   "pinewick",
+   "mystery",
+   "swapped"
+  ],
+  "fora": "real crimes, real people, violence, scams"
  }
 }
