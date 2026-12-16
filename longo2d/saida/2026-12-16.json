@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-16",
+ "canal": "Pinewick Mysteries",
+ "status": "publicado",
+ "at": "2026-12-16T06:41:14+00:00",
+ "title": "The Library Map Heist: Can You Spot the Candle Lie?",
+ "topic": "Deductive candle burn rate to dismantle a fabricated timeline",
+ "duration": 744.2,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "9.30: narration mentions a ten-inch candle stub, but the label says candle 1",
+   "46.50: label says candle 1",
+   "213.90: narration says two full hours, but image says 1/4 hour window",
+   "269.70: narration says two hours, but image says 30 min before",
+   "678.90: narration mentions twelve inch tapers, but label says 10.0 green wax"
+  ]
+ },
+ "words": 1886,
+ "minutos_de_maquina": 34.0,
+ "video_id": "n8vbj6wTyGA",
+ "url": "https://youtu.be/n8vbj6wTyGA",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
