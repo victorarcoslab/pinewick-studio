@@ -2,7 +2,7 @@
  "nome": "Pinewick Mysteries",
  "nicho": "fair-play mini mysteries from the small town of Pinewick",
  "ficcao": true,
- "formato": "a cozy, light fair-play mystery in the small town of Pinewick where THE VIEWER is the detective: one odd or missing everyday object (a pie, a key, a muddy boot), three suspects with one visible clue each, every clue on screen; the last line asks 'Who did it? Comment below.'",
+ "formato": "a cozy, light fair-play mystery in the small town of Pinewick where THE VIEWER is the detective: open on the impossible detail itself (the pie is gone and the window is locked from inside), never on the town or the weather; one odd or missing everyday object, three suspects with one visible clue each, every clue on screen, each suspect in at most three lines; the last line asks who did it in one short question.",
  "cenas": [
   "hook",
   "clue",
@@ -85,7 +85,7 @@
  },
  "padrao": {
   "medido_em": "2026-12-14",
-  "gancho": "Line 1 speaks to the viewer as the detective ('You have sixty seconds to solve this.') and scene 1 is clue with the missing or odd object itself.",
+  "gancho": "Line 1 is the impossible detail, stated as already found ('The pie is gone, and the window is locked from inside.'); line 2 makes the viewer the detective with a deadline; scene 1 is clue with the missing or odd object itself.",
   "titulos": [
    "The Case of the Missing Golden Acorn",
    "Can You Solve the Case of the Wet Umbrella?",
@@ -98,5 +98,6 @@
    "swapped"
   ],
   "fora": "real crimes, real people, violence, scams"
- }
+ },
+ "alvo_s": 52
 }
