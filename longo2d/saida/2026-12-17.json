@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-17",
+ "canal": "Pinewick Mysteries",
+ "status": "erro",
+ "at": "2026-12-17T00:59:09+00:00",
+ "title": "The $18,000 Car Show Heist: Spot the Oil Stain Lie",
+ "topic": "Deductive mineral oil radial diffusion on ceramic to expose timeline",
+ "duration": 668.7,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "25.05: on-screen suspect list includes Arthur instead of Gideon"
+  ]
+ },
+ "words": 1882,
+ "minutos_de_maquina": 46.4,
+ "etapa": "publicar",
+ "erro": "RuntimeError: início do upload: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:490055838391'.\",\n    \"errors\": [\n      {\n        \"message\": \"Quota exceeded for quota metric 'Video Uploa"
+}
