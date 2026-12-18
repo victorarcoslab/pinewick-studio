@@ -1,9 +1,19 @@
 {
  "date": "2026-12-18",
  "canal": "Pinewick Mysteries",
- "status": "erro",
- "at": "2026-12-18T18:13:49+00:00",
- "etapa": "roteiro",
- "erro": "AttributeError: 'list' object has no attribute 'get'",
- "minutos_de_maquina": 5.0
+ "status": "publicado",
+ "at": "2026-12-18T18:20:05+00:00",
+ "title": "Who Stole the $15,000 Trophy? Solve the Chilled Cider Mystery",
+ "topic": "Deductive condensation evaporation rate to expose a winter indoor alibi",
+ "duration": 652.7,
+ "qa_visual": {
+  "ok": true,
+  "problems": []
+ },
+ "words": 1879,
+ "minutos_de_maquina": 47.8,
+ "video_id": "NXodShko5Bg",
+ "url": "https://youtu.be/NXodShko5Bg",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
 }
