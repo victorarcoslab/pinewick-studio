@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-18",
+ "canal": "Pinewick Mysteries",
+ "status": "erro",
+ "at": "2026-12-18T18:13:49+00:00",
+ "etapa": "roteiro",
+ "erro": "AttributeError: 'list' object has no attribute 'get'",
+ "minutos_de_maquina": 5.0
+}
